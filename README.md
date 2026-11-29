@@ -83,4 +83,4 @@ If you are not comfortable with a program that auto-starts, use `--run` only.
 
 ## 📄 License
 
-No license file yet — add one before publishing.
+No license file yet — consider adding one (MIT or Apache-2.0 are good defaults).
